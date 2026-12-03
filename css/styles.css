@@ -4,7 +4,7 @@
   box-sizing: border-box;
  }
  :root {
-  --primary-color: rgb(42, 67, 117);
+  --primary-color: rgb(250, 9, 9);
   --secondary-color: rgb(148, 54, 117);
   --accent-color: white;
   --color4: khaki;
@@ -196,7 +196,7 @@ background-color: rgb(6, 158, 158);
    background-color: rgb(163, 124, 89);
 }
 .feature-card.three {
-   background-color: yellowgreen;
+   background-color: rgb(50, 205, 115);
 }
 .feature-card p {
   
@@ -387,9 +387,9 @@ font-size: 18px;
    padding: 8px;
 }
 .footer-container [class="footer-links"]  li a {
-   background: rgba(87, 92, 94, 0.39);
+  
    font-weight: bold;
-   color: #01e1ff;
+   color: #2023f7;
    margin: 8px; 
 }
 .footer-container [class="footer-links"]  li a:hover {
